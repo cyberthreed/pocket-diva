@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Diva 📱 a Y2K flip phone by cyber</title>
+<meta name="description" content="a Y2K flip phone on the web. byte texts you with attitude, you compose ringtones, decorate your wallpaper with stickers, and play lip gloss snake.">
+<meta property="og:type" content="website"><meta property="og:title" content="Pocket Diva 📱 you have 1 new text">
+<meta property="og:description" content="a Y2K flip phone where byte texts you with attitude. ringtones, stickers and lip gloss snake included.">
+<meta property="og:image" content="https://cyberthreed.github.io/pocket-diva/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0610">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Silkscreen&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="https://cyberthreed.github.io/portfolio/">cyber</a>
+  <button class="pill" id="soundBtn" aria-pressed="false">🔇 sound off</button>
+</header>
+
+<main class="stage">
+  <div class="intro">
+    <h1>pocket<br><span>diva</span></h1>
+    <p>a flip phone from the year 2003. <b>byte</b> has your number and opinions about everything.</p>
+    <ul class="how">
+      <li><kbd>space</kbd> flip it open</li>
+      <li><kbd>←↑↓→</kbd> move · <kbd>enter</kbd> select · <kbd>esc</kbd> back</li>
+      <li><kbd>0–9</kbd> <kbd>*</kbd> <kbd>#</kbd> the keypad</li>
+    </ul>
+  </div>
+
+  <div class="phone closed" id="phone">
+    <!-- closed: the outside of the clamshell -->
+    <button class="lid-front" id="lidFront" aria-label="flip the phone open">
+      <span class="gems" aria-hidden="true"></span>
+      <span class="mini" id="mini"><b id="miniTime">12:00</b><small id="miniNote">1 new text 💌</small></span>
+      <span class="brand">DIVA</span>
+      <span class="flip-hint">tap to flip open</span>
+    </button>
+
+    <!-- open: top half -->
+    <div class="top-half" id="topHalf">
+      <div class="speaker"><i></i><i></i><i></i><i></i></div>
+      <div class="screen" id="screen" role="application" aria-label="phone screen" tabindex="0">
+        <div class="bar"><span class="sig" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>DIVA</b><span id="clock">12:00</span><span class="bat" aria-hidden="true"></span></div>
+        <div class="view" id="view"></div>
+        <div class="softs"><span id="soft1">select</span><span id="soft2">back</span></div>
+      </div>
+      <span class="logo-strip">✦ pocket diva ✦</span>
+    </div>
+    <div class="hinge" aria-hidden="true"><i></i></div>
+    <!-- open: bottom half -->
+    <div class="bottom-half" id="bottomHalf">
+      <div class="nav">
+        <button class="sk s1" data-k="soft1" aria-label="left soft key">—</button>
+        <div class="dpad">
+          <button class="up" data-k="up" aria-label="up">▲</button><button class="left" data-k="left" aria-label="left">◀</button>
+          <button class="ok" data-k="ok" aria-label="ok">OK</button>
+          <button class="right" data-k="right" aria-label="right">▶</button><button class="down" data-k="down" aria-label="down">▼</button>
+        </div>
+        <button class="sk s2" data-k="back" aria-label="back">—</button>
+      </div>
+      <div class="keys" id="keys"></div>
+      <span class="mic" aria-hidden="true"></span>
+    </div>
+    <div class="charm" id="charm" aria-hidden="true"><i class="cord"></i><i class="bead"></i><i class="gloss"></i></div>
+  </div>
+</main>
+
+<footer class="end">made by <a href="https://cyberthreed.github.io/portfolio/">cyber</a> ✦ <a href="https://github.com/cyberthreed/pocket-diva">the code</a> ✦ no real texts were sent in the making of this phone</footer>
+<script src="phone.js"></script>
+</body>
+</html>
